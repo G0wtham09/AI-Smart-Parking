@@ -3,7 +3,7 @@ import pandas as pd
 from PIL import Image
 from datetime import date, timedelta
 from streamlit_autorefresh import st_autorefresh
-from live_camera import open_camera, read_camera_frame, close_camera
+
 
 
 from parking.parking_manager import ParkingManager
